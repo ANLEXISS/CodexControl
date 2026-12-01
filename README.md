@@ -33,4 +33,4 @@ This README describes the project direction only. There is currently no committe
 
 ## License
 
-Future original code and the contents of this repository are available under the [PolyForm Noncommercial License 1.0.0](LICENSE). Commercial use, compensated professional use, and use intended to provide a commercial advantage require separate permission from the copyright holder.
+Future original code and the contents of this repository are available under the [PolyForm Noncommercial License 1.0.0](LICENSE). Commercial use, including paid products or services built on the software, requires separate permission from the copyright holder.
