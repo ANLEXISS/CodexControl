@@ -1,0 +1,17 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "codex-control"
+version = "0.1.0"
+description = "A bounded state-machine prototype for evidence-driven coding supervision"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "PolyForm-Noncommercial-1.0.0" }
+
+[project.scripts]
+codex-control = "codex_control.__main__:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/codex_control"]

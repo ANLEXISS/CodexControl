@@ -2,7 +2,9 @@
 
 Concept repository for a Linux supervisor that coordinates structured agentic coding loops and uses executable tests as the completion boundary.
 
-> **Status:** design placeholder. No implementation has been published in this repository yet.
+> **Status:** early executable prototype. The repository currently validates a
+> deterministic state machine only; it does not yet launch coding agents or
+> execute untrusted commands.
 
 ## Intended workflow
 
@@ -27,9 +29,26 @@ The intended controller sits outside the coding agent and keeps authority over p
 - Reproducible logs and failure evidence.
 - Safe termination when validation cannot establish success.
 
+## Prototype
+
+The first bounded prototype models phase transitions, retry limits and terminal
+outcomes:
+
+```bash
+python -m unittest discover -s tests -v
+python -m codex_control --max-attempts 3
+```
+
+It deliberately contains no shell runner, network integration or autonomous
+write capability. See [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) and
+[`ROADMAP.md`](ROADMAP.md).
+
 ## Current limitations
 
-This README describes the project direction only. There is currently no committed supervisor, protocol, test runner or validated integration. Future implementation details should be treated as proposals until code and executable evidence are added.
+There is no coding-agent adapter, sandbox, persistent event log or validated
+integration. The state machine is an executable design boundary, not a complete
+supervisor. Future behavior remains a proposal until code and executable
+evidence are added.
 
 ## License
 
